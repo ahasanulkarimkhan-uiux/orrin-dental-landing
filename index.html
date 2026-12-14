@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orrin Dental | General and restorative dentistry in Miami</title>
+<meta name="description" content="General and restorative dentistry in Miami. Fees, dentists, hours and appointment requests.">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap bar-row">
+    <a class="logo" href="index.html" aria-label="Orrin Dental, home"><img src="assets/logo-mark.svg" alt="" width="40" height="40"><span>Orrin <em>Dental</em></span></a>
+    <nav class="links" id="menu" aria-label="Main">
+      <div class="drop">
+        <button type="button" class="drop-btn" aria-expanded="false" aria-controls="sub">Treatments</button>
+        <div class="sub" id="sub">
+          <a href="#" data-page="Dental implants">Dental implants</a>
+          <a href="#" data-page="Crowns and fillings">Crowns and fillings</a>
+          <a href="#" data-page="Root canal treatment">Root canal treatment</a>
+          <a href="#" data-page="Gum treatment">Gum treatment</a>
+          <a href="#" data-page="Teeth whitening">Teeth whitening</a>
+          <a href="#" data-page="All treatments">All treatments</a>
+        </div>
+      </div>
+      <a href="#" data-page="Fees">Fees</a>
+      <a href="#" data-page="About">About</a>
+      <a href="#" data-page="Contact">Contact</a>
+      <a class="menu-book" href="tel:+13055550142" data-book>Book an appointment</a>
+    </nav>
+    <a class="bar-tel" href="tel:+13055550142">(305) 555-0142</a>
+    <a class="btn btn-bar" href="tel:+13055550142" data-book>Book an appointment</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-photo">
+      <img id="hero-img" src="assets/img/hero-v2-1600.webp" srcset="assets/img/hero-v2-960.webp 960w, assets/img/hero-v2-1600.webp 1600w, assets/img/hero-v2-2400.webp 2400w" sizes="(max-width:900px) 100vw, 70vw" width="2400" height="1602" alt="A dentist in a navy scrub top treats a reclined patient in a bright treatment room" fetchpriority="high">
+    </div>
+    <div class="hero-copy">
+      <h1><span class="line"><span>General and</span></span> <span class="line"><span>restorative dentistry</span></span> <span class="line"><span>in Miami</span></span></h1>
+      <p>Check-ups, fillings, crowns and implants for adults. Your first visit ends with a written plan and its cost.</p>
+      <div class="actions">
+        <a class="btn arrow" href="tel:+13055550142" data-book>Book an appointment</a>
+        <a class="btn btn-line" href="tel:+13055550142">Call (305) 555-0142</a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="quick" aria-label="Quick links">
+    <a href="tel:+13055550142" data-book="Check-up or cleaning"><strong>Book a check-up</strong><span>Pick a preferred day</span></a>
+    <a href="tel:+13055550142" data-book="Toothache"><strong>Toothache today</strong><span>Request a visit or call</span></a>
+    <a href="#" data-page="Fees"><strong>Fees</strong><span>Exam and X-rays $150</span></a>
+    <a href="#" data-page="Insurance"><strong>Insurance</strong><span>What to bring with you</span></a>
+  </nav>
+
+  <section class="depth" aria-labelledby="depth">
+    <div class="wrap">
+      <div class="depth-head reveal">
+        <h2 id="depth">How deep is the damage?</h2>
+        <p>Choose a part of the tooth to see the usual treatment and its fee. Only an exam can tell which one is yours.</p>
+      </div>
+      <div class="depth-grid">
+        <div class="layers" role="group" aria-label="Part of the tooth">
+        <button type="button" data-k="enamel" aria-controls="f-enamel" aria-pressed="true"><strong>Enamel</strong><span>The hard outer shell</span></button>
+        <button type="button" data-k="dentin" aria-controls="f-dentin" aria-pressed="false"><strong>Dentin</strong><span>The layer under the shell</span></button>
+        <button type="button" data-k="pulp" aria-controls="f-pulp" aria-pressed="false"><strong>Pulp and root canals</strong><span>Nerve and blood supply</span></button>
+        <button type="button" data-k="lost" aria-controls="f-lost" aria-pressed="false"><strong>The tooth is gone</strong><span>Replaced from the root up</span></button>
+        </div>
+        <figure class="tooth-fig">
+        <svg id="fig" data-layer="enamel" viewBox="20 0 650 760" role="img" aria-label="Cross-section of a molar showing enamel, dentin, root canals, gum and jaw bone">
+          <path class="bone" d="M40 400 C110 392 150 380 178 372 L200 372 C300 385 340 385 440 372 C490 388 540 396 600 400 L600 720 L40 720 Z"/>
+          <g class="natural">
+            <path class="dentin" d="M190 262 C190 218 192 190 210 172 C226 158 244 166 260 180 C274 192 286 200 300 200 C314 200 326 192 340 180 C356 166 374 158 390 172 C408 190 412 218 410 262 C410 290 414 315 418 335 C428 375 448 420 450 480 C452 560 438 630 418 668 C408 690 392 688 386 668 C374 630 378 560 362 500 C350 455 330 420 300 418 C270 420 250 455 238 500 C222 560 226 630 214 668 C208 688 192 690 182 668 C162 630 148 560 150 480 C152 420 172 375 182 335 Z"/>
+            <path class="enamel" d="M182 335 C164 308 146 270 146 220 C146 165 160 128 196 108 C218 96 244 108 262 124 C276 136 288 146 300 146 C312 146 324 136 338 124 C356 108 382 96 404 108 C440 128 454 165 454 220 C454 270 436 308 418 335 C414 315 410 290 410 262 C412 218 408 190 390 172 C374 158 356 166 340 180 C326 192 314 200 300 200 C286 200 274 192 260 180 C244 166 226 158 210 172 C192 190 188 218 190 262 C190 290 186 315 182 335 Z"/>
+            <path class="pulp" d="M248 330 C244 305 246 275 244 250 C243 232 256 228 264 240 C276 258 288 268 300 268 C312 268 324 258 336 240 C344 228 357 232 356 250 C354 275 356 305 352 330 C352 350 362 370 378 400 C404 450 418 520 416 580 C414 620 408 648 404 660 C400 668 396 662 396 652 C398 610 396 540 378 480 C364 430 336 380 300 378 C264 380 236 430 222 480 C204 540 202 610 204 652 C204 662 200 668 196 660 C192 648 186 620 184 580 C182 520 196 450 222 400 C238 370 248 350 248 330 Z"/>
+          </g>
+          <g class="implant">
+            <path class="cap" d="M214 340 C190 310 146 270 146 220 C146 165 160 128 196 108 C218 96 244 108 262 124 C276 136 288 146 300 146 C312 146 324 136 338 124 C356 108 382 96 404 108 C440 128 454 165 454 220 C454 270 410 310 386 340 Z"/>
+            <path class="metal" d="M270 340 L330 340 L338 396 L262 396 Z"/>
+            <path class="metal" d="M258 396 L342 396 L340 420 L356 432 L338 444 L336 464 L352 476 L334 488 L332 508 L348 520 L330 532 L328 552 L342 564 L325 576 L322 600 L336 612 L318 624 L312 652 C308 668 292 668 288 652 L282 624 L264 612 L278 600 L275 576 L258 564 L272 552 L270 532 L252 520 L268 508 L266 488 L248 476 L264 464 L262 444 L244 432 L260 420 Z"/>
+          </g>
+          <path class="gum" d="M40 352 C100 348 150 340 182 322 C190 345 188 362 178 376 C140 388 90 398 40 402 Z"/>
+          <path class="gum" d="M600 352 C540 348 450 340 418 322 C410 345 412 362 422 376 C460 388 550 398 600 402 Z"/>
+          <rect id="tag" class="tag" rx="4" width="0" height="0"/>
+          <g class="natural-label">
+            <path class="lead" d="M440 150 H520"/><text data-for="enamel" x="526" y="156">Enamel</text>
+            <path class="lead" d="M395 290 H520"/><text data-for="dentin" x="526" y="296">Dentin</text>
+            <path class="lead" d="M405 520 H520"/><text data-for="pulp" x="526" y="526">Root canal</text>
+          </g>
+          <g class="implant-label">
+            <path class="lead" d="M440 180 H520"/><text x="526" y="186">Crown</text>
+            <path class="lead" d="M332 368 H520"/><text x="526" y="374">Abutment</text>
+            <path class="lead" d="M336 548 H520"/><text data-for="lost" x="526" y="554">Implant</text>
+          </g>
+          <path class="lead" d="M120 362 V330"/><text x="76" y="320">Gum</text>
+          <text x="70" y="690">Jaw bone</text>
+        </svg>
+        </figure>
+        <div class="findings" aria-live="polite">
+        <div class="finding" id="f-enamel" data-k="enamel">
+          <h3>A small chip or cavity</h3>
+          <p>You may notice a rough edge, a dark spot or mild sensitivity.</p>
+          <p class="price"><strong>$230</strong> <span>tooth-colored filling, one tooth</span></p>
+          <div class="actions">
+            <a class="btn arrow" href="tel:+13055550142" data-book="Filling or crown">Book an exam</a>
+            <a class="more" href="#" data-page="Fillings">About fillings</a>
+          </div>
+        </div>
+        <div class="finding" id="f-dentin" data-k="dentin">
+          <h3>Damage below the shell</h3>
+          <p>You may feel pain with sweet, hot or cold food. How much tooth is left decides between a filling and a crown.</p>
+          <p class="price"><strong>$1,400</strong> <span>porcelain crown</span></p>
+          <div class="actions">
+            <a class="btn arrow" href="tel:+13055550142" data-book="Filling or crown">Book an exam</a>
+            <a class="more" href="#" data-page="Crowns and fillings">Crowns and fillings</a>
+          </div>
+        </div>
+        <div class="finding" id="f-pulp" data-k="pulp">
+          <h3>The nerve is involved</h3>
+          <p>You may have throbbing pain, lasting sensitivity or swelling near the tooth. Call if the pain is strong.</p>
+          <p class="price"><strong>$1,300</strong> <span>root canal on a molar; front tooth $900</span></p>
+          <div class="actions">
+            <a class="btn arrow" href="tel:+13055550142" data-book="Toothache">Request a visit</a>
+            <a class="more" href="#" data-page="Root canal treatment">About root canals</a>
+          </div>
+        </div>
+        <div class="finding" id="f-lost" data-k="lost">
+          <h3>Nothing left to repair</h3>
+          <p>After we check the bone, an implant can carry a new crown. A bridge or a denture are other options.</p>
+          <p class="price"><strong>$4,000</strong> <span>implant with abutment and crown</span></p>
+          <div class="actions">
+            <a class="btn arrow" href="tel:+13055550142" data-book="Implant consultation">Book a consultation</a>
+            <a class="more" href="#" data-page="Dental implants">How implants work</a>
+          </div>
+        </div>
+        </div>
+      </div>
+      <h3 class="also-title" id="also">Also at the clinic</h3>
+      <ul class="also" aria-labelledby="also">
+        <li><a href="#" data-page="Check-ups and cleaning"><span>Check-ups and cleaning</span><em>$130</em></a></li>
+        <li><a href="#" data-page="Gum treatment"><span>Gum treatment</span><em>after exam</em></a></li>
+        <li><a href="#" data-page="Tooth extractions"><span>Tooth extractions</span><em>from $225</em></a></li>
+        <li><a href="#" data-page="Teeth whitening"><span>Teeth whitening</span><em>$550</em></a></li>
+        <li><a href="#" data-page="Night guards"><span>Night guards</span><em>$600</em></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <figure class="care">
+    <img src="assets/img/care-1600.webp" srcset="assets/img/care-960.webp 960w, assets/img/care-1600.webp 1600w, assets/img/care-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="A dentist looks through a dental microscope while treating a reclined patient" loading="lazy">
+  </figure>
+
+  <section class="block plan" aria-labelledby="plan">
+    <div class="wrap">
+      <div class="plan-head reveal">
+        <h2 id="plan">Your written plan</h2>
+        <p>Your first visit takes about an hour: exam and X-rays, then the findings in plain language. You leave with a page like this one. Tick items to see how the total changes.</p>
+      </div>
+      <div class="sheet reveal">
+        <div class="sheet-top">
+          <strong>Orrin Dental</strong>
+          <span>Treatment plan, fees in US dollars before insurance</span>
+        </div>
+        <div class="cols" aria-hidden="true"><span>Treatment</span><span>Tooth</span><span>Order</span><span>Fee</span></div>
+        <fieldset class="pick">
+          <legend class="sr">Treatments, tooth, order and fee</legend>
+          <label><input type="checkbox" value="150" checked><span class="what">New patient exam and X-rays</span><span class="tooth">All teeth</span><span class="when">First visit</span><strong>$150</strong></label>
+          <label><input type="checkbox" value="130" checked><span class="what">Cleaning</span><span class="tooth">All teeth</span><span class="when">First visit</span><strong>$130</strong></label>
+          <label><input type="checkbox" value="230" checked><span class="what">Tooth-colored filling</span><span class="tooth">Tooth 19</span><span class="when">Second visit</span><strong>$230</strong></label>
+          <label><input type="checkbox" value="1300"><span class="what">Root canal, molar</span><span class="tooth">Tooth 30</span><span class="when">Second visit</span><strong>$1,300</strong></label>
+          <label><input type="checkbox" value="1400"><span class="what">Porcelain crown</span><span class="tooth">Tooth 30</span><span class="when">Third visit</span><strong>$1,400</strong></label>
+          <label><input type="checkbox" value="900"><span class="what">Root canal, front tooth</span><span class="tooth">Tooth 8</span><span class="when">As needed</span><strong>$900</strong></label>
+          <label><input type="checkbox" value="225"><span class="what">Simple extraction</span><span class="tooth">Tooth 17</span><span class="when">As needed</span><strong>$225</strong></label>
+          <label><input type="checkbox" value="4000"><span class="what">Implant with abutment and crown</span><span class="tooth">Tooth 14</span><span class="when">Later stage</span><strong>$4,000</strong></label>
+          <label><input type="checkbox" value="550"><span class="what">In-office whitening</span><span class="tooth">Front teeth</span><span class="when">Optional</span><strong>$550</strong></label>
+          <label><input type="checkbox" value="600"><span class="what">Custom night guard</span><span class="tooth">Upper arch</span><span class="when">Optional</span><strong>$600</strong></label>
+        </fieldset>
+        <button type="button" class="show-all" id="show-all" aria-expanded="false" hidden>Show all fees</button>
+        <div class="sheet-foot">
+          <fieldset class="cover">
+            <legend>How will you pay?</legend>
+            <div class="cover-pick">
+              <label><input type="radio" name="cover" value="ins" checked><span>With dental insurance</span></label>
+              <label><input type="radio" name="cover" value="self"><span>Without insurance</span></label>
+            </div>
+            <p data-cover="ins">Bring your card and a photo ID. We show what your plan is expected to cover. Your insurer makes the final decision on each claim.</p>
+            <p data-cover="self" hidden>You see the fee for each item before treatment starts. Larger plans are split into stages, and you hear how payment is scheduled before you agree.</p>
+          </fieldset>
+          <div class="total">
+            <span>Estimated total</span>
+            <output id="total" aria-live="polite">$510</output>
+            <a class="btn arrow" href="tel:+13055550142" data-book data-estimate>Book with this plan</a>
+          </div>
+        </div>
+      </div>
+      <p class="small">Final treatment costs are confirmed after consultation. Tooth numbers show how a plan reads; yours come from your exam.</p>
+    </div>
+  </section>
+
+  <section class="week" aria-labelledby="week">
+    <div class="wrap">
+      <div class="week-head">
+        <h2 id="week">This week at the clinic</h2>
+        <p class="status" id="status" hidden></p>
+      </div>
+      <p class="hours-line">Monday to Friday 8:00 am to 6:00 pm. Saturday 9:00 am to 2:00 pm. Sunday closed.</p>
+      <div class="days" id="days" role="group" aria-label="Choose a day"></div>
+      <div class="chairs">
+        <article class="chair" data-chair="varela">
+          <div class="who">
+            <img class="portrait" src="assets/img/dr-varela-480.webp" srcset="assets/img/dr-varela-240.webp 240w, assets/img/dr-varela-480.webp 480w" sizes="(max-width:640px) 104px, 192px" width="480" height="600" loading="lazy" alt="Portrait of Dr. Elena Varela">
+            <h3>Dr. Elena Varela, DMD</h3>
+            <p>General and restorative dentist</p>
+            <p class="nervous">Nervous about dentists? Dr. Varela explains each step and agrees a hand signal for a pause. <a href="tel:+13055550142" data-book="Something else" data-dentist="Dr. Varela">Book a first talk</a></p>
+          </div>
+          <div class="open-times">
+            <h4>Open times</h4>
+            <div class="slots" data-dentist="Dr. Varela"><a class="btn btn-ink" href="tel:+13055550142" data-book data-dentist="Dr. Varela">Request a time</a></div>
+          </div>
+          <div class="bio">
+            <details class="quals" open>
+              <summary>Qualifications</summary>
+              <dl>
+              <div><dt>Degree</dt><dd>Doctor of Dental Medicine</dd></div>
+              <div><dt>Training</dt><dd>One-year residency in advanced general dentistry</dd></div>
+              <div><dt>License</dt><dd>Licensed to practice dentistry in Florida</dd></div>
+              <div><dt>Focus</dt><dd>Fillings, crowns, root canal treatment, anxious patients</dd></div>
+              <div><dt>Languages</dt><dd>English and Spanish</dd></div>
+              <div><dt>In clinic</dt><dd>Monday to Thursday</dd></div>
+            </dl>
+            </details>
+            <a class="more" href="#" data-page="Dr. Elena Varela">Full profile</a>
+          </div>
+        </article>
+        <article class="chair" data-chair="ellery">
+          <div class="who">
+            <img class="portrait" src="assets/img/dr-ellery-480.webp" srcset="assets/img/dr-ellery-240.webp 240w, assets/img/dr-ellery-480.webp 480w" sizes="(max-width:640px) 104px, 192px" width="480" height="600" loading="lazy" alt="Portrait of Dr. Marcus Ellery">
+            <h3>Dr. Marcus Ellery, DDS</h3>
+            <p>Implant and restorative dentist</p>
+          </div>
+          <div class="open-times">
+            <h4>Open times</h4>
+            <div class="slots" data-dentist="Dr. Ellery"><a class="btn btn-ink" href="tel:+13055550142" data-book data-dentist="Dr. Ellery">Request a time</a></div>
+          </div>
+          <div class="bio">
+            <details class="quals" open>
+              <summary>Qualifications</summary>
+              <dl>
+              <div><dt>Degree</dt><dd>Doctor of Dental Surgery</dd></div>
+              <div><dt>Training</dt><dd>Continuing education in implant surgery and restoration</dd></div>
+              <div><dt>License</dt><dd>Licensed to practice dentistry in Florida</dd></div>
+              <div><dt>Focus</dt><dd>Implants, crowns and bridges, extractions</dd></div>
+              <div><dt>Languages</dt><dd>English</dd></div>
+              <div><dt>In clinic</dt><dd>Tuesday to Saturday</dd></div>
+            </dl>
+            </details>
+            <a class="more" href="#" data-page="Dr. Marcus Ellery">Full profile</a>
+          </div>
+        </article>
+      </div>
+      <p class="call">Cannot find a time that works? <a href="tel:+13055550142">Call (305) 555-0142</a></p>
+      <h3 class="here-title" id="here">Getting here</h3>
+      <dl class="here">
+        <div><dt>Address</dt><dd>1840 Orrin Court, Suite 200<br>Miami, FL 33100</dd></div>
+        <div><dt>Parking</dt><dd>Free patient parking behind the building. Enter from the side street.</dd></div>
+        <div><dt>Bus and rideshare</dt><dd>A bus stop is a two minute walk away. Drop-off is at the front door.</dd></div>
+        <div><dt>Access</dt><dd>Step-free entrance and an elevator to Suite 200. Two accessible parking spaces.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block urgent" aria-labelledby="urgent">
+    <div class="wrap">
+      <div class="urgent-head reveal">
+        <h2 id="urgent">Before you reach the clinic</h2>
+        <p>First steps for common dental emergencies. They do not replace an exam, so call us as soon as you can.</p>
+      </div>
+      <div class="urgent-grid">
+        <div class="knocked reveal">
+          <h3>An adult tooth is knocked out</h3>
+          <p>Time matters most here. Keep the tooth moist and get to a dentist right away.</p>
+          <ol>
+            <li><strong>Pick it up by the white top.</strong> Leave the root untouched.</li>
+            <li><strong>Put it back in the socket if you can.</strong> Hold it there gently.</li>
+            <li><strong>If you cannot, keep it moist.</strong> Use milk, a tooth preservation kit or the space between cheek and gum.</li>
+          </ol>
+          <a class="btn arrow" href="tel:+13055550142">Call (305) 555-0142</a>
+        </div>
+        <ul class="others-urgent reveal">
+          <li><h3>Cracked or broken tooth</h3><p>Rinse with warm water. Hold a cold compress to the cheek and bring any pieces with you.</p></li>
+          <li><h3>Lost crown or filling</h3><p>Keep the crown and bring it. Do not fix it with household glue.</p></li>
+          <li><h3>Toothache</h3><p>Rinse with warm water and floss gently. Do not put aspirin on the tooth or gums.</p></li>
+          <li class="alarm"><h3>Swelling that affects breathing or swallowing</h3><p>Call <a href="tel:911">911</a> or go to an emergency room now.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="logo logo-big" href="index.html" aria-label="Orrin Dental, home"><img src="assets/logo-mark.svg" alt="" width="96" height="96"><span>Orrin <em>Dental</em></span></a>
+      <nav aria-label="Footer treatments">
+        <h2>Treatments</h2>
+        <a href="#" data-page="Dental implants">Dental implants</a>
+        <a href="#" data-page="Crowns and fillings">Crowns and fillings</a>
+        <a href="#" data-page="All treatments">All treatments</a>
+      </nav>
+      <nav aria-label="Footer clinic">
+        <h2>Clinic</h2>
+        <a href="#" data-page="About">About</a>
+        <a href="#" data-page="Fees">Fees</a>
+        <a href="#" data-page="Contact">Contact</a>
+        <a href="#" data-page="Insurance">Insurance</a>
+        <a href="#" data-page="Common questions">Common questions</a>
+        <a href="#" data-page="Privacy">Privacy</a>
+      </nav>
+      <div>
+        <h2>Visit</h2>
+        <p>1840 Orrin Court, Suite 200<br>Miami, FL 33100</p>
+        <a href="tel:+13055550142">(305) 555-0142</a>
+        <p>Monday to Saturday</p>
+      </div>
+    </div>
+    <div class="legal"><p>&copy; 2026 Orrin Dental</p><p class="note">Design concept for a portfolio. Clinic, address, dentists, prices and hours are samples. Dentist portraits are AI-generated. Stock photography: the hero and care photographs are from Pexels, used under the Pexels License. The booking form sends and saves nothing.</p></div>
+  </div>
+</footer>
+
+<dialog class="panel" id="book" aria-labelledby="book-title">
+  <div class="panel-head"><h2 id="book-title">Request an appointment</h2><button type="button" class="close" data-close>Close</button></div>
+  <form id="book-form" novalidate>
+    <p class="progress" id="progress">Step 1 of 4</p>
+    <div class="meter" aria-hidden="true"><span></span></div>
+    <fieldset class="stage" data-stage="1">
+      <legend tabindex="-1">What do you need?</legend>
+      <div class="opts" id="reasons">
+        <label><input type="radio" name="reason" value="Check-up or cleaning"><span>Check-up or cleaning</span></label>
+        <label><input type="radio" name="reason" value="Toothache"><span>Toothache</span></label>
+        <label><input type="radio" name="reason" value="Filling or crown"><span>Filling or crown</span></label>
+        <label><input type="radio" name="reason" value="Implant consultation"><span>Implant consultation</span></label>
+        <label><input type="radio" name="reason" value="Something else"><span>Something else</span></label>
+      </div>
+      <p class="err" id="e-reason"></p>
+    </fieldset>
+    <fieldset class="stage" data-stage="2" hidden>
+      <legend tabindex="-1">Which day and time?</legend>
+      <label for="f-day">Preferred day</label>
+      <input id="f-day" name="day" type="date" aria-describedby="e-day">
+      <p class="err" id="e-day"></p>
+      <div class="opts times" id="times" role="group" aria-label="Preferred time"></div>
+      <p class="err" id="e-time"></p>
+    </fieldset>
+    <fieldset class="stage" data-stage="3" hidden>
+      <legend tabindex="-1">How can we reach you?</legend>
+      <label for="f-name">Full name</label>
+      <input id="f-name" name="name" autocomplete="name" aria-describedby="e-name">
+      <p class="err" id="e-name"></p>
+      <label for="f-phone">Phone number</label>
+      <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-phone">
+      <p class="err" id="e-phone"></p>
+    </fieldset>
+    <fieldset class="stage" data-stage="4" hidden>
+      <legend tabindex="-1">Check your request</legend>
+      <dl class="summary" id="summary"></dl>
+    </fieldset>
+    <div class="nav-row">
+      <button type="button" class="back" hidden>Back</button>
+      <button class="btn" type="submit">Continue</button>
+    </div>
+  </form>
+  <div id="book-done" hidden tabindex="-1">
+    <h3>Request complete</h3>
+    <p id="done-text"></p>
+    <button type="button" class="btn" data-close>Done</button>
+  </div>
+</dialog>
+
+<dialog class="panel" id="page" aria-labelledby="page-title">
+  <div class="panel-head"><h2 id="page-title">Page</h2><button type="button" class="close" data-close>Close</button></div>
+  <p>This page is not available yet. Please call the practice.</p>
+  <p><a class="tel" href="tel:+13055550142">Call (305) 555-0142</a></p>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
